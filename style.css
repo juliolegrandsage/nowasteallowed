@@ -1,0 +1,91 @@
+@font-face {
+    font-family: "Bebas";
+    src: url("/BebasNeue-Regular.ttf");
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    border: 0%;
+    font-size: 100%;
+    font: inherit;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+}
+
+header h1{
+    font-family: "Bebas";
+}
+
+header p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+}
+
+header ul li{
+    margin-left: 25px;
+    margin-right: 25px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition-duration: 0.5s;
+}
+
+header ul li:hover{
+    font-size: 20px;
+}
+
+main .marketing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main article{
+    width: 60%;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+main article button{
+    width: 100%;
+    margin: 20px auto;
+    border: none;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+main article button a{
+    text-decoration: none;
+}
+main article button a:visited{
+    text-decoration: none;
+}
+
+main article button p{
+    color: white;
+    font-family: "Bebas";
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+main article button:hover{
+    filter: opacity(0.5);
+}
